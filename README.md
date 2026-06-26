@@ -17,10 +17,10 @@ Ensure both `traffic_fsm.v` and `tb_traffic_fsm.v` are placed in the same workin
 2. Compile the Design
 Since the testbench file safely links the design via the `include "traffic_fsm.v" directive, you only need to pass the testbench file to the compiler:
 iverilog -o traffic_fsm.vvp .\tb_traffic_fsm.v
-3.Run the Simulation
+3. Run the Simulation
 Execute the compiled simulation object using the runtime engine:
 vvp .\traffic_fsm.vvp
-4.View Waveforms
+4. View Waveforms
 Open the generated dump.vcd file in GTKWave to inspect the clock, state registers, and output timing diagrams:
 gtkwave dump.vcd
 📋 File Structure
